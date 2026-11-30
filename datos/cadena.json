@@ -1,0 +1,113 @@
+{
+  "dificultad": 2,
+  "bloques": [
+    {
+      "indice": 0,
+      "datos": {
+        "tipo": "genesis",
+        "red": "NetTrace-v1"
+      },
+      "hash_previo": "0000000000000000000000000000000000000000000000000000000000000000",
+      "dificultad": 1,
+      "marca_tiempo": 0,
+      "nonce": 4,
+      "hash": "0f0bba53145c2a94b5c066f353225570023c48760d9570f05227dcef15b268d1"
+    },
+    {
+      "indice": 1,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "R1",
+        "archivo": "r1-bgp.conf",
+        "hash_contenido": "ed706888c5101e1ea6aeaa76bd61f986d6633f2284bc38c196a1d6eeca76c831",
+        "actor": "OPERADOR",
+        "motivo": "Actualizar sesión eBGP"
+      },
+      "hash_previo": "0f0bba53145c2a94b5c066f353225570023c48760d9570f05227dcef15b268d1",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809644942200,
+      "nonce": 486,
+      "hash": "00e02ec6b300795762fa5e1bb364a919675f5b7101de09e851ada9be5ad28f43"
+    },
+    {
+      "indice": 2,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "R2",
+        "archivo": "r2-ruta.conf",
+        "hash_contenido": "8c8a74e541c3c369d6d5f207b194eda00ad8130ee5a83299344c43f9195b0e5d",
+        "actor": "CONTRATISTA",
+        "motivo": "Registrar ruta estática"
+      },
+      "hash_previo": "00e02ec6b300795762fa5e1bb364a919675f5b7101de09e851ada9be5ad28f43",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809654611100,
+      "nonce": 176,
+      "hash": "0010c149d2e84a51d5e83b63ff40b970cd43f2b5ddfa98637365f2484850b8af"
+    },
+    {
+      "indice": 3,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "SW1",
+        "archivo": "sw1-vlan.conf",
+        "hash_contenido": "5bed4399929c59cf2646321e7026dc2d8781f71b3c1d132156be419d9a4a4469",
+        "actor": "CONTRATISTA",
+        "motivo": "Crear VLAN de gestión"
+      },
+      "hash_previo": "0010c149d2e84a51d5e83b63ff40b970cd43f2b5ddfa98637365f2484850b8af",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809657521500,
+      "nonce": 1661,
+      "hash": "00b1f627baf09274ecabbda1f575c47496fe2dc3fa455a2ab2aee6a817d6d3b3"
+    },
+    {
+      "indice": 4,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "DNS1",
+        "archivo": "dns-zone.conf",
+        "hash_contenido": "2acb5c0eb4417f3375a7097dcfbb9936dae63a1b3886841bd69cf63ea4554d16",
+        "actor": "OPERADOR",
+        "motivo": "Actualizar registro DNS"
+      },
+      "hash_previo": "00b1f627baf09274ecabbda1f575c47496fe2dc3fa455a2ab2aee6a817d6d3b3",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809686337700,
+      "nonce": 108,
+      "hash": "007e0de5f33a8428498a7eb0146676f6f1df2423ff0bd0f9a7aa06912b5aa755"
+    },
+    {
+      "indice": 5,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "WEB1",
+        "archivo": "web-vhost.conf",
+        "hash_contenido": "d8e57c7fff602af7a4648a88afd0a6d2f1532f4093ac7a2f024b5de16a861eb8",
+        "actor": "CONTRATISTA",
+        "motivo": "Actualizar VirtualHost"
+      },
+      "hash_previo": "007e0de5f33a8428498a7eb0146676f6f1df2423ff0bd0f9a7aa06912b5aa755",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809689363100,
+      "nonce": 442,
+      "hash": "00c51ab231b02b4cbade203d450a44c92869fb327b86aea21a35dbb864cc0ba3"
+    },
+    {
+      "indice": 6,
+      "datos": {
+        "tipo": "cambio",
+        "equipo": "FW1",
+        "archivo": "fw1-rules.conf",
+        "hash_contenido": "c319bfc3d763a97173f8f15cf411e1b9ea32e837afb4ad844335e80b84b46b33",
+        "actor": "OPERADOR",
+        "motivo": "Actualizar regla HTTPS"
+      },
+      "hash_previo": "00c51ab231b02b4cbade203d450a44c92869fb327b86aea21a35dbb864cc0ba3",
+      "dificultad": 2,
+      "marca_tiempo": 1796070809696669400,
+      "nonce": 187,
+      "hash": "0036770ac3a473169b9d17d483df50c5c0ecc47132e94ee38b3cade9c4d20137"
+    }
+  ]
+}
